@@ -6,3 +6,5 @@ plotly
 numpy
 scikit-learn
 matplotlib
+streamlit>=1.35.0
+google-genai>=0.3.0
